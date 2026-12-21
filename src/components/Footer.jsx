@@ -33,12 +33,10 @@ export default function Footer() {
       <div style={{ maxWidth: 1100, margin: "0 auto" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 40, marginBottom: 40 }}>
           <div>
-            <Logo light/>
+            <Logo light full/>
             <p style={{ fontSize: 14, color: "#6B8099", marginTop: 14, lineHeight: 1.7, maxWidth: 260, fontFamily: "'DM Sans', sans-serif" }}>
               Agentes IA personalizados para negocios que gestionan citas. Atención automática, 24/7, por WhatsApp.
-            </p>
-            <p style={{ fontSize: 13, color: "#3AA898", fontStyle: "italic", marginTop: 10, fontFamily: "'DM Sans', sans-serif" }}>Never miss an opportunity.</p>
-          </div>
+            </p>          </div>
           <div>
             <div style={{ fontSize: 13, fontWeight: 700, color: "#E8F4F0", textTransform: "uppercase", letterSpacing: 1, marginBottom: 16, fontFamily: "'DM Sans', sans-serif" }}>Producto</div>
             {PRODUCT_LINKS.map(({ label, anchor }) => (
